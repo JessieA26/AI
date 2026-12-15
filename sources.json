@@ -1,4 +1,38 @@
 {
+  "fallback_contacts": [
+    {
+      "id": "contact_aca",
+      "title_en": "Office of Academic Affairs (Courses, Grades, Graduation)",
+      "title_zh": "教務處（選課、成績、畢業、學籍）",
+      "url_en": "https://aca.nccu.edu.tw/en/",
+      "url_zh": "https://aca.nccu.edu.tw/zh/",
+      "notes": "Contact for curriculum, registration, course add/drop, grades, and graduation inquiries."
+    },
+    {
+      "id": "contact_osa",
+      "title_en": "Office of Student Affairs (Dorms, Scholarships, Counseling)",
+      "title_zh": "學務處（宿舍、獎助學金、諮商輔導）",
+      "url_en": "https://osa.nccu.edu.tw",
+      "url_zh": "https://osa.nccu.edu.tw",
+      "notes": "Contact for dormitory housing, student aid, overseas Chinese advising, and counseling."
+    },
+    {
+      "id": "contact_oic",
+      "title_en": "Office of International Cooperation (International & Exchange)",
+      "title_zh": "國際合作事務處（國際生、交換學生）",
+      "url_en": "https://oic.nccu.edu.tw",
+      "url_zh": "https://oic.nccu.edu.tw",
+      "notes": "Contact for international student scholarships and outbound/inbound exchange programs."
+    },
+    {
+      "id": "contact_inccu",
+      "title_en": "iNCCU Portal",
+      "title_zh": "iNCCU 愛政大校務系統",
+      "url_en": "https://i.nccu.edu.tw/Login.aspx?ReturnUrl=%2fHome.aspx",
+      "url_zh": "https://i.nccu.edu.tw/Login.aspx?ReturnUrl=%2fHome.aspx",
+      "notes": "Official NCCU student portal for account services and announcements."
+    }
+  ],
   "sources": [
     {
       "id": "scholarship_international",
@@ -377,7 +411,7 @@
       "fallback_translate_from_zh": false,
       "notes": "1. Check semester grades: 行動政大 app -> NAMI -> 成績查看 (Online Mark Inquiry). 2. Leave inquiry facility: 行動政大 app -> NAMI -> 學生請假 (Leave Inquiry Facility) -> fill out required info. 3. Class timetable (課表): 行動政大 app -> 我的課表.",
       "keywords": ["leave inquiry", "student leave", "timetable", "class schedule", "行動政大", "學生請假", "我的課表", "課表"],
-      "negative_keywords": []
+      "negative_keywords": []  
     }
   ]
 }
