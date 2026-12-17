@@ -42,7 +42,7 @@
       "url_en": "https://oic.nccu.edu.tw/Post/1074",
       "url_zh": "https://oic.nccu.edu.tw/Post/1074",
       "fallback_translate_from_zh": false,
-      "keywords": ["international student scholarship", "international scholarship", "國際學生獎學金", "外籍生獎學金", "scholarship"],
+      "keywords": ["international student scholarship", "international scholarship", "國際學生獎學金", "外籍生獎學金", "scholarship", "獎學金"],
       "negative_keywords": ["overseas chinese", "僑生", "emergency", "急難"]
     },
     {
@@ -53,8 +53,8 @@
       "url_en": "https://impis.nccu.edu.tw/eng/PageDoc?fid=10736",
       "url_zh": null,
       "fallback_translate_from_zh": false,
-      "keywords": ["master scholarship", "impis", "碩士學程獎學金", "研究所獎學金"],
-      "negative_keywords": ["overseas chinese", "僑生"]
+      "keywords": ["master scholarship", "impis", "碩士學程獎學金", "研究所獎學金", "獎學金"],
+      "negative_keywords": ["overseas chinese", "僑生", "bachelor", "學士"]
     },
     {
       "id": "scholarship_overseas_chinese_new",
@@ -64,7 +64,7 @@
       "url_en": null,
       "url_zh": "https://osa.nccu.edu.tw/tw/生活事務暨僑生輔導組/僑生輔導業務/新僑生入學專區/獎助學金-新僑生入學專區",
       "fallback_translate_from_zh": true,
-      "keywords": ["overseas chinese", "new overseas chinese", "僑生獎助學金", "新僑生"],
+      "keywords": ["overseas chinese", "new overseas chinese", "僑生獎助學金", "新僑生", "獎學金"],
       "negative_keywords": []
     },
     {
@@ -75,8 +75,8 @@
       "url_en": null,
       "url_zh": "https://osa.nccu.edu.tw/tw/?Itemid=222/",
       "fallback_translate_from_zh": true,
-      "keywords": ["overseas chinese advising", "僑生輔導", "僑生"],
-      "negative_keywords": []
+      "keywords": ["overseas chinese advising", "僑生輔導", "僑生", "獎學金"],
+      "negative_keywords": ["international", "international student", "international scholarship", "外籍生"]
     },
     {
       "id": "financial_aid_on_campus",
@@ -86,7 +86,7 @@
       "url_en": "https://osa.nccu.edu.tw/gb/life-guidance-and-overseas-chinese-student-advising-section/13597-student-emergency-financial-aid-application",
       "url_zh": "https://osa.nccu.edu.tw/tw/生活事務暨僑生輔導組/學生助學措施/獎助學金/校內獎助學金申請流程",
       "fallback_translate_from_zh": false,
-      "keywords": ["financial aid", "emergency aid", "助學金", "校內獎助學金", "急難救助"],
+      "keywords": ["financial aid", "emergency aid", "助學金", "校內獎助學金", "急難救助","獎學金"],
       "negative_keywords": []
     },
     {
