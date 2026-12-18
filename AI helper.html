@@ -634,9 +634,7 @@
       }
 
       // 2. Explicit non-academic words ("what food near nccu?", "what to eat?", "cola")
-      console.log("promptText:", JSON.stringify(promptText), "nonAcademic:", isExplicitlyNonAcademic(promptText));
       if (isExplicitlyNonAcademic(promptText)) {
-        console.log("HIT non-academic branch");
         appendMessage("assistant", buildOffTopicReplyHtml(promptText), true);
         return;
       }
